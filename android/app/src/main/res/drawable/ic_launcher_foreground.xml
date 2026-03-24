@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportHeight="108"
+    android:viewportWidth="108">
+
+    <!-- Outer circle with gradient feel (green) -->
+    <path
+        android:fillColor="#22c55e"
+        android:pathData="M54,22
+            A32,32 0 1,1 53.99,22z" />
+
+    <!-- Inner circle (dark) -->
+    <path
+        android:fillColor="#0f172a"
+        android:pathData="M54,26
+            A28,28 0 1,1 53.99,26z" />
+
+    <!-- Accent ring (cyan) -->
+    <path
+        android:fillColor="#06b6d4"
+        android:pathData="M54,24
+            A30,30 0 1,1 53.99,24z"
+        android:strokeColor="#06b6d4"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000" />
+
+    <!-- Egyptian Pound symbol "E" part -->
+    <path
+        android:fillColor="#22c55e"
+        android:pathData="M42,40 L42,68 L56,68 L56,64 L46,64 L46,56 L54,56 L54,52 L46,52 L46,44 L56,44 L56,40 Z" />
+
+    <!-- Pound sterling cross strokes -->
+    <path
+        android:fillColor="#06b6d4"
+        android:pathData="M40,49 L58,49 L58,46 L40,46 Z" />
+    <path
+        android:fillColor="#06b6d4"
+        android:pathData="M40,59 L58,59 L58,56 L40,56 Z" />
+
+    <!-- Small budget chart bars (right side accent) -->
+    <path
+        android:fillColor="#22c55e"
+        android:pathData="M60,58 L64,58 L64,68 L60,68 Z" />
+    <path
+        android:fillColor="#06b6d4"
+        android:pathData="M66,50 L70,50 L70,68 L66,68 Z" />
+    <path
+        android:fillColor="#22c55e"
+        android:pathData="M60,68 L70,68 L70,69 L60,69 Z" />
+</vector>

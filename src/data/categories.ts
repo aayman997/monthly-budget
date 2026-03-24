@@ -1,0 +1,132 @@
+import type { Category } from "../types";
+
+export const USD_RATE = 50;
+export const EGP = (v: number) => `${Math.round(v).toLocaleString()} EGP`;
+
+export const CATEGORIES: Record<string, Category> = {
+  utilities: {
+    label: "Housing & Utilities",
+    icon: "🏠",
+    color: "#64748b",
+    description: "Rent, bills, and services",
+    items: [
+      { id: "electricity", name: "Electricity", unit: "/mo", qty: 1, price: 800, note: "Tiered rates, summer higher" },
+      { id: "gas", name: "Natural gas", unit: "/mo", qty: 1, price: 100, note: "Cooking + water heating" },
+      { id: "water", name: "Water", unit: "/mo", qty: 1, price: 150, note: "Municipal supply" },
+      { id: "internet", name: "Home internet", unit: "/mo", qty: 1, price: 1100, note: "WE/Vodafone fiber" },
+      { id: "mobile", name: "Mobile plans (x2)", unit: "/mo", qty: 2, price: 200, note: "Mid-tier data plans" },
+    ],
+  },
+  groceries: {
+    label: "Groceries & Household",
+    icon: "🛒",
+    color: "#22c55e",
+    description: "Food, cleaning supplies, and household essentials",
+    items: [
+      { id: "chicken_breast", name: "Chicken breast (kg)", unit: "kg/mo", qty: 12, price: 290, note: "~3kg/week, primary protein" },
+      { id: "eggs", name: "Eggs (30-pack tray)", unit: "trays/mo", qty: 4, price: 160, note: "~1 tray/week" },
+      { id: "beef_lean", name: "Lean beef (kg)", unit: "kg/mo", qty: 4, price: 440, note: "1kg/week, varied cuts" },
+      { id: "fish", name: "Fish/seafood (kg)", unit: "kg/mo", qty: 3, price: 250, note: "Tilapia/bouri, omega-3s" },
+      { id: "greek_yogurt", name: "Yogurt/labneh", unit: "packs/mo", qty: 12, price: 42, note: "High protein dairy" },
+      { id: "cheese", name: "White cheese (kg)", unit: "kg/mo", qty: 2, price: 160, note: "Baladi cheese, Zone fat source" },
+      { id: "milk", name: "Milk (liter)", unit: "L/mo", qty: 8, price: 45, note: "Juhayna or similar" },
+      { id: "vegetables", name: "Mixed vegetables", unit: "EGP/mo", qty: 1, price: 1800, note: "Tomatoes, peppers, spinach, broccoli, etc." },
+      { id: "fruits", name: "Fruits (Zone-friendly)", unit: "EGP/mo", qty: 1, price: 1200, note: "Berries, apples, oranges — lower GI" },
+      { id: "olive_oil", name: "Olive oil (liter)", unit: "L/mo", qty: 2, price: 900, note: "Primary Zone fat source" },
+      { id: "nuts", name: "Nuts & almonds (kg)", unit: "kg/mo", qty: 1.5, price: 1000, note: "Zone fat blocks" },
+      { id: "oats", name: "Oats (kg)", unit: "kg/mo", qty: 2, price: 80, note: "Complex carb source" },
+      { id: "rice", name: "Rice (kg)", unit: "kg/mo", qty: 3, price: 60, note: "Moderate — Zone limits grains" },
+      { id: "bread", name: "Whole wheat bread", unit: "packs/mo", qty: 8, price: 20, note: "Minimal, Zone-controlled" },
+      { id: "cooking_oil", name: "Sunflower oil (liter)", unit: "L/mo", qty: 2, price: 100, note: "General cooking" },
+      { id: "spices_misc", name: "Spices, condiments, tea", unit: "EGP/mo", qty: 1, price: 400, note: "Garlic, lemon, herbs, tea, coffee" },
+    ],
+  },
+  supplements: {
+    label: "Supplements & Recovery",
+    icon: "💊",
+    color: "#8b5cf6",
+    description: "CrossFit performance stack",
+    items: [
+      // { id: "whey", name: "Whey protein (2.2kg)", unit: "tubs/mo", qty: 1, price: 2200, note: "ON Gold Standard or equivalent" },
+      { id: "creatine", name: "Creatine monohydrate", unit: "tubs/mo", qty: 0.5, price: 2000, note: "5g/day, lasts ~2 months" },
+      // { id: "fish_oil", name: "Fish oil / Omega-3", unit: "bottles/mo", qty: 0.5, price: 400, note: "Anti-inflammatory" },
+      // { id: "multivitamin", name: "Multivitamin", unit: "bottles/mo", qty: 0.5, price: 350, note: "Monthly equivalent" },
+    ],
+  },
+  crossfit: {
+    label: "CrossFit & Fitness",
+    icon: "🏋️",
+    color: "#ef4444",
+    description: "Training 5 days/week",
+    items: [
+      { id: "gym_membership", name: "CrossFit box membership", unit: "/mo", qty: 1, price: 1100, note: "Mid-range Cairo box" },
+      { id: "gear", name: "Gear maintenance/replacement", unit: "/mo", qty: 1, price: 300, note: "Grips, tape, wrist wraps, averaged" },
+      { id: "running_events", name: "Race entries (averaged)", unit: "/mo", qty: 1, price: 200, note: "Half marathon entries spread monthly" },
+    ],
+  },
+  dining: {
+    label: "Dining Out & Coffee",
+    icon: "☕",
+    color: "#f59e0b",
+    description: "Eating out for 2",
+    items: [
+      { id: "street_food", name: "Street food meals (for 2)", unit: "meals/mo", qty: 8, price: 100, note: "Koshari, foul" },
+      { id: "casual_restaurant", name: "Casual restaurant (for 2)", unit: "meals/mo", qty: 4, price: 350, note: "Gad, Abou Shakra tier, shawarma" },
+      { id: "midrange_dinner", name: "Mid-range dinner (for 2)", unit: "meals/mo", qty: 2, price: 800, note: "Zamalek/Maadi restaurants" },
+      { id: "fast_food", name: "Fast food (for 2)", unit: "meals/mo", qty: 3, price: 600, note: "McDonald's, KFC meals" },
+      { id: "coffee_chain", name: "Café visits (Cilantro etc)", unit: "visits/mo", qty: 8, price: 200, note: "2 drinks per visit" },
+      { id: "ahwa", name: "Traditional ahwa visits", unit: "visits/mo", qty: 6, price: 60, note: "Turkish coffee + shisha" },
+    ],
+  },
+  transport: {
+    label: "Transportation",
+    icon: "🚗",
+    color: "#06b6d4",
+    description: "Getting around Cairo",
+    items: [
+      { id: "fuel", name: "Fuel (92 octane)", unit: "liters/mo", qty: 80, price: 19.25, note: "~20L/week for the Ibiza" },
+      { id: "uber", name: "Uber/Careem rides", unit: "rides/mo", qty: 10, price: 50, note: "Short-medium trips" },
+      { id: "car_maintenance", name: "Car maintenance (avg)", unit: "/mo", qty: 1, price: 500, note: "Oil, parts, averaged monthly" },
+      // { id: "metro", name: "Metro rides", unit: "rides/mo", qty: 15, price: 10, note: "Daily commute supplement" },
+    ],
+  },
+  entertainment: {
+    label: "Entertainment & Leisure",
+    icon: "🎬",
+    color: "#ec4899",
+    description: "Fun stuff",
+    items: [
+      { id: "cinema", name: "Cinema (for 2)", unit: "visits/mo", qty: 2, price: 400, note: "VOX standard tickets + snacks" },
+      { id: "streaming", name: "Streaming (Netflix/Shahid)", unit: "/mo", qty: 1, price: 250, note: "Combined subscriptions" },
+      { id: "misc_leisure", name: "Misc outings", unit: "/mo", qty: 1, price: 500, note: "Parks, events, activities" },
+    ],
+  },
+  spouse: {
+    label: "Spouse",
+    icon: "💍",
+    color: "#f472b6",
+    description: "Spouse expenses",
+    items: [],
+  },
+  charity: {
+    label: "Charity",
+    icon: "🤲",
+    color: "#10b981",
+    description: "Donations and giving",
+    items: [],
+  },
+  investment: {
+    label: "Investment",
+    icon: "📈",
+    color: "#3b82f6",
+    description: "Savings and investments",
+    items: [],
+  },
+  others: {
+    label: "Others / Exceptional",
+    icon: "📦",
+    color: "#a78bfa",
+    description: "Miscellaneous and one-off expenses",
+    items: [],
+  },
+};
